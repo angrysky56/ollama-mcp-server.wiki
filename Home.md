@@ -1,3 +1,8 @@
+
+![image](https://github.com/user-attachments/assets/5537f62d-0155-4473-96a6-d2bbbf0921c4)
+
+
+```plaintext
 ollama-mcp-server on  master [✘!] is 📦 v0.1.0 via 🐍 v3.13.2 (ollama-mcp-server) 
 ❯ /home/ty/Repositories/ai_workspace/ollama-mcp-server/.venv/bin/python /home/ty/Repositories/ai_workspace/ollama-mcp-server/fast-agent-scripts/basic_agent.py
 === Basic Agent Workflow ===
@@ -90,3 +95,4 @@ basic_agent_agent > What is the latest news on the India Pakistan conflict?
 
 
 basic_agent_agent >
+```
